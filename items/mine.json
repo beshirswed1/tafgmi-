@@ -1,0 +1,800 @@
+    {
+    "CPUs": [
+        {
+        "name": "Intel Core Ultra 5 225F - 10-Core (6P+4E), up to 4.9 GHz, LGA 1851 Processor Box",
+        "price_SAR": 1099.0,
+        "price_USD": 293.07,
+        "description": "معالج إنتل يحتوي على 10 أنوية.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel Core Ultra 9 285K - 24-Core (8P+16E), up to 5.70 GHz, LGA 1851 Processor Box",
+        "price_SAR": 2849.0,
+        "price_USD": 759.73,
+        "description": "معالج إنتل يحتوي على 24 أنوية.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel Core Ultra 7 265KF - 20 Cores, up to 5.50 GHz, LGA 1851 Processor - BOX",
+        "price_SAR": 1499.0,
+        "price_USD": 399.73,
+        "description": "معالج إنتل يحتوي على 20 أنوية بسرعة تصل إلى 5.50 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "AMD Processor Ryzen 5 7600X - 6-Core 4.7 GHz - Socket AM5 - 105W Desktop Processor",
+        "price_SAR": 1290.0,
+        "price_USD": 344.00,
+        "description": "معالج إيه إم دي يحتوي على 6 أنوية بسرعة تصل إلى 4.7 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel Ultra core 5 245KF CPU With LS720 Liquid Cooler Bundle",
+        "price_SAR": 1699.0,
+        "price_USD": 452.27,
+        "description": "معالج إنتل.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel core Ultra 9 285K With DeepCool MYSTIQUE 360 LCD Liquid Cooler INFINIARC EDITION Bundle",
+        "price_SAR": 3399.0,
+        "price_USD": 905.07,
+        "description": "معالج إنتل.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel CPU Desktop Core i7-14700KF (up to 5.60 GHz, 33MB, LGA1700) box",
+        "price_SAR": 1649.0,
+        "price_USD": 439.73,
+        "description": "معالج إنتل بسرعة تصل إلى 5.60 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "AMD Ryzen 7 9800X3D - Ryzen 7 9000 Series Zen 5 CPU",
+        "price_SAR": 2199.0,
+        "price_USD": 586.40,
+        "description": "معالج إيه إم دي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel CPU Desktop Core i7-14700K (up to 5.60 GHz, 33MB, LGA1700) box",
+        "price_SAR": 1769.0,
+        "price_USD": 471.73,
+        "description": "معالج إنتل بسرعة تصل إلى 5.60 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel Core Ultra 7 265K - 20 Cores, LGA 1851 Processor Box",
+        "price_SAR": 1949.0,
+        "price_USD": 519.73,
+        "description": "معالج إنتل يحتوي على 20 أنوية.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "AMD Ryzen 5 9600X - Ryzen 5 9000 Series Granite Ridge (Zen 5) 6-Core 3.9 GHz - Socket AM5 65W - Radeon Graphics Processor",
+        "price_SAR": 1989.0,
+        "price_USD": 530.40,
+        "description": "معالج إيه إم دي يحتوي على 6 أنوية بسرعة تصل إلى 3.9 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel CPU Desktop Core i9-14900KF (up to 6.00 GHz, 36MB, LGA1700) tray",
+        "price_SAR": 1150.0,
+        "price_USD": 306.67,
+        "description": "معالج إنتل بسرعة تصل إلى 6.00 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel CPU Desktop Core i5-14600KF (up to 5.30 GHz, 24MB, LGA1700) box",
+        "price_SAR": 3999.0,
+        "price_USD": 1066.40,
+        "description": "معالج إنتل بسرعة تصل إلى 5.30 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "AMD Ryzen 9 9950X3D 16-Core, 4.3 GHz, AM5 Socket Processor",
+        "price_SAR": 1560.0,
+        "price_USD": 416.00,
+        "description": "معالج إيه إم دي يحتوي على 16 أنوية بسرعة تصل إلى 4.3 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Intel Core i7-11700K - Core i7 11th Gen Rocket Lake 8-Core 3.6 GHz - LGA 1200 CPU",
+        "price_SAR": 1150.0,
+        "price_USD": 306.67,
+        "description": "معالج إنتل يحتوي على 8 أنوية بسرعة تصل إلى 3.6 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "AMD Ryzen 7 9700X - Ryzen 7 9000 Series Granite Ridge (Zen 5) 8-Core 3.8 GHz - Socket AM5 65W - Radeon Graphics Processor",
+        "price_SAR": 0.0,
+        "price_USD": 0.0,
+        "description": "معالج إيه إم دي يحتوي على 8 أنوية بسرعة تصل إلى 3.8 جيجاهرتز.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        }
+    ],
+    "GPUs": [
+        {
+        "name": "ASUS PRIME GeForce RTX 5060 8GB GDDR7 OC Edition GPU",
+        "price_SAR": 1719.0,
+        "price_USD": 458.40,
+        "description": "بطاقة رسومية من أسوس.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "PNY NVIDIA QUADRO RTX A4000 16GB GDDR6 (EC)",
+        "price_SAR": 4499.0,
+        "price_USD": 1199.73,
+        "description": "بطاقة رسومية من PNY بسعة ذاكرة 16 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "GIGABYTE AORUS GeForce RTX 5060 Ti 16GB OC",
+        "price_SAR": 2149.0,
+        "price_USD": 573.07,
+        "description": "بطاقة رسومية من جيجابايت بسعة ذاكرة 16 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "MSI NVIDIA RTX 5880 ADA Digital Edition 24GB GDDR6",
+        "price_SAR": 30999.0,
+        "price_USD": 8266.40,
+        "description": "بطاقة رسومية من MSI بسعة ذاكرة 24 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "ASUS ROG Strix GeForce RTX 5070 Ti 16GB OC White Edition",
+        "price_SAR": 5399.0,
+        "price_USD": 1439.73,
+        "description": "بطاقة رسومية من أسوس بسعة ذاكرة 16 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "PNY NVIDIA Quadro RTX A3000 12GB GDDR6",
+        "price_SAR": 2349.0,
+        "price_USD": 626.40,
+        "description": "بطاقة رسومية من PNY بسعة ذاكرة 12 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "ASUS ROG Strix GeForce RTX 5090 24GB White OC",
+        "price_SAR": 24899.0,
+        "price_USD": 6639.73,
+        "description": "بطاقة رسومية من أسوس بسعة ذاكرة 24 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "ASUS Prime GeForce RTX 5060 Ti 16GB White Edition",
+        "price_SAR": 2349.0,
+        "price_USD": 626.40,
+        "description": "بطاقة رسومية من أسوس بسعة ذاكرة 16 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "GIGABYTE WINDFORCE GeForce RTX 5090 24GB GDDR6X",
+        "price_SAR": 14049.0,
+        "price_USD": 3746.40,
+        "description": "بطاقة رسومية من جيجابايت بسعة ذاكرة 24 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "GIGABYTE GeForce RTX 5090 GAMING OC 24G",
+        "price_SAR": 2299.0,
+        "price_USD": 613.07,
+        "description": "بطاقة رسومية من جيجابايت بسعة ذاكرة 24 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "PNY NVIDIA RTX A2000 12GB GDDR6",
+        "price_SAR": 6849.0,
+        "price_USD": 1826.40,
+        "description": "بطاقة رسومية من PNY بسعة ذاكرة 12 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "PNY NVIDIA RTX A1000 8GB GDDR6",
+        "price_SAR": 6549.0,
+        "price_USD": 1746.40,
+        "description": "بطاقة رسومية من PNY بسعة ذاكرة 8 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "PNY GeForce RTX 5080 16GB OC",
+        "price_SAR": 9999.0,
+        "price_USD": 2666.40,
+        "description": "بطاقة رسومية من PNY بسعة ذاكرة 16 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "Gigabyte WINDFORCE GeForce RTX 5080 16GB GDDR6X",
+        "price_SAR": 6699.0,
+        "price_USD": 1786.40,
+        "description": "بطاقة رسومية من جيجابايت بسعة ذاكرة 16 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "Gigabyte AORUS GeForce RTX 5090 MASTER 24GB GDDR6X",
+        "price_SAR": 1999.0,
+        "price_USD": 532.53,
+        "description": "بطاقة رسومية من جيجابايت بسعة ذاكرة 24 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        },
+        {
+        "name": "PNY NVIDIA RTX A5000 24GB GDDR6",
+        "price_SAR": 9999.0,
+        "price_USD": 2666.40,
+        "description": "بطاقة رسومية من PNY بسعة ذاكرة 24 جيجابايت.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8244/image_1024?unique=e5d7f53"
+        }
+    ],
+    "RAM": [
+        {
+        "name": "Kingston 16GB 5200MT/s DDR5 CL40 DIMM (Kit of 2) FURY Beast RGB XMP KF552C40BBAK2-16",
+        "price_SAR": 315.0,
+        "price_USD": 84.00,
+        "description": "ذاكرة عشوائية من كينغستون بسعة 16 جيجابايت (DDR5).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston FURY Beast RGB 16GB 5200MT/s DDR5 CL40 DIMM (Kit of 2) White Memory",
+        "price_SAR": 319.0,
+        "price_USD": 85.07,
+        "description": "ذاكرة عشوائية من كينغستون بسعة 16 جيجابايت (DDR5).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "TEAMGROUP T-Force Delta RGB 16GB (2 x 8GB) DDR4 3200 BLACK Desktop Memory",
+        "price_SAR": 219.0 ,
+        "price_USD": 58.40,
+        "description": "ذاكرة عشوائية من TeamGroup بسعة 16 جيجابايت (DDR4).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "TEAMGROUP DELTA RGB DDR5 16GB(2x8GB) 5200MHz CL40 BLACK DESKTOP MEMORY",
+        "price_SAR": 399.0,
+        "price_USD": 106.40,
+        "description": "ذاكرة عشوائية من TeamGroup بسعة 16 جيجابايت (DDR5).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Teamgroup Delta RGB 16GB (16GBx1) DDR4 3200MHz Black Desktop Memory",
+        "price_SAR": 199.0,
+        "price_USD": 53.07,
+        "description": "ذاكرة عشوائية من TeamGroup بسعة 16 جيجابايت (DDR4).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "TEAMGROUP T-Force Delta RGB 16GB (2 x 8) 3600MHz - Black DDR4 Memory",
+        "price_SAR": 219.0,
+        "price_USD": 58.40,
+        "description": "ذاكرة عشوائية من TeamGroup بسعة 16 جيجابايت (DDR4).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Teamgroup Delta RGB 16GB (8*2) 3000MHz DDR4 Black Desktop Memory",
+        "price_SAR": 189.0,
+        "price_USD": 50.40,
+        "description": "ذاكرة عشوائية من TeamGroup بسعة 16 جيجابايت (DDR4).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston Fury Beast 32GB 6000MT/s DDR5 CL36 DIMM (2x16GB) White Desktop Gaming Memory Kit with 2 - KF560C36BWE2K2-32",
+        "price_SAR": 379.0,
+        "price_USD": 101.07,
+        "description": "ذاكرة عشوائية من كينغستون بسعة 32 جيجابايت (DDR5).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Teamgroup DELTA RGB 16GB (2x8GB) DDR4 3200, DESKTOP BLACK MEMORY",
+        "price_SAR": 189.0,
+        "price_USD": 50.40,
+        "description": "ذاكرة عشوائية من TeamGroup بسعة 16 جيجابايت (DDR4).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "CORSAIR Vengeance 32GB (2 x 16GB) 288-Pin DDR5 5200 Memory",
+        "price_SAR": 559.0,
+        "price_USD": 149.07,
+        "description": "ذاكرة عشوائية من كورسير بسعة 32 جيجابايت (DDR5).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "CORSAIR Dominator Titanium 64GB (2 x 32GB) DDR5 6000 Memory - CMP64GX5M2B6000C30",
+        "price_SAR": 1059.0,
+        "price_USD": 282.40,
+        "description": "ذاكرة عشوائية من كورسير بسعة 64 جيجابايت (DDR5).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "KINGSTON DIMM DDR5 32GB (2x16GB kit) 6800MT/s KF568C36RSK2-32 FURY Renegade Silver",
+        "price_SAR": 459.0,
+        "price_USD": 122.40,
+        "description": "ذاكرة عشوائية من كينغستون بسعة 32 جيجابايت (DDR5).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston FURY Renegade RGB 32GB (16GB x2) DDR5 6400 Silver/Black Memory - KF564C32RSAK2-32",
+        "price_SAR": 529.0,
+        "price_USD": 141.07,
+        "description": "ذاكرة عشوائية من كينغستون بسعة 32 جيجابايت (DDR5).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "TeamGroup T-Force XTREEM ARGB 16GB (2 x 8GB) DDR4 4000 Desktop Memory WHITE",
+        "price_SAR": 239.0,
+        "price_USD": 63.73,
+        "description": "ذاكرة عشوائية من TeamGroup بسعة 16 جيجابايت (DDR4).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "TEAMGROUP T-Force Delta RGB DDR4 32GB (2x16GB) 3600MHz CL18 Desktop Black Gaming Memory",
+        "price_SAR": 339.0,
+        "price_USD": 90.40,
+        "description": "ذاكرة عشوائية من TeamGroup بسعة 32 جيجابايت (DDR4).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "CORSAIR Dominator Titanium 64GB (2 x 32GB) DDR5 6400 White Memory",
+        "price_SAR": 839.0,
+        "price_USD": 223.73,
+        "description": "ذاكرة عشوائية من كورسير بسعة 64 جيجابايت (DDR5).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        }
+    ],
+    "SSD": [
+        {
+        "name": "Kingston 500GB SNV3S M.2 NVMe, 5000MB/s R, 3000MB/s W Solid State Drive",
+        "price_SAR": 255.0,
+        "price_USD": 68.00,
+        "description": "قرص SSD من كينغستون بسعة 500 جيجابايت وواجهة NVMe (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston 2TB SNV3S M.2 NVMe, 6000MB/s R, 5000MB/s W, Solid State Drive",
+        "price_SAR": 1049.0,
+        "price_USD": 279.73,
+        "description": "قرص SSD من كينغستون بسعة 2 تيرابايت وواجهة NVMe (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Corsair MP700 PRO 1TB with Air Cooler PCIe Gen5 x4 NVMe 2.0 M.2 SSD",
+        "price_SAR": 1899.0,
+        "price_USD": 506.40,
+        "description": "قرص SSD من كورسير بسعة 1 تيرابايت وواجهة PCIe Gen5 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston KC3000 2TB PCIe 4.0 NVMe M.2 SSD",
+        "price_SAR": 1349.0,
+        "price_USD": 359.73,
+        "description": "قرص SSD من كينغستون بسعة 2 تيرابايت وواجهة PCIe 4.0 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Corsair MP700 PRO with Air Cooler 2TB PCIe Gen5 x4 NVMe 2.0 M.2 SSD",
+        "price_SAR": 1799.0,
+        "price_USD": 479.73,
+        "description": "قرص SSD من كورسير بسعة 2 تيرابايت وواجهة PCIe Gen5 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Corsair MP700 PRO SE with Air Cooler 2TB PCIe Gen5 x4 NVMe 2.0 M.2 SSD",
+        "price_SAR": 1799.0,
+        "price_USD": 479.73,
+        "description": "قرص SSD من كورسير بسعة 2 تيرابايت وواجهة PCIe Gen5 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston 2TB NV3 M.2 2230 PCIe 4.0 NVMe Micro SSD",
+        "price_SAR": 739.0,
+        "price_USD": 197.07,
+        "description": "قرص SSD من كينغستون بسعة 2 تيرابايت وواجهة NVMe (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston 1TB NV3 M.2 2230 PCIe 4.0 NVMe Micro SSD",
+        "price_SAR": 549.0,
+        "price_USD": 146.40,
+        "description": "قرص SSD من كينغستون بسعة 1 تيرابايت وواجهة NVMe (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston 500G NV3 M.2 2230 PCIe 4.0 NVMe Micro SSD",
+        "price_SAR": 449.0,
+        "price_USD": 119.73,
+        "description": "قرص SSD من كينغستون بسعة 500 جيجابايت وواجهة NVMe (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston 1TB Fury Renegade SSD M.2 (2280), NVMe, PCIe 4.0, Gen 4x4, Heatsink",
+        "price_SAR": 719.0,
+        "price_USD": 191.73,
+        "description": "قرص SSD من كينغستون بسعة 1 تيرابايت وواجهة NVMe (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston 4096GB KC3000 PCIe 4.0 NVMe 4TB M.2 SSD",
+        "price_SAR": 2299.0,
+        "price_USD": 613.07,
+        "description": "قرص SSD من كينغستون بسعة 4 تيرابايت وواجهة PCIe 4.0 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Corsair MP700 PRO 4TB with Air Cooler PCIe Gen5 x4 NVMe 2.0 M.2 SSD",
+        "price_SAR": 1899.0,
+        "price_USD": 506.40,
+        "description": "قرص SSD من كورسير بسعة 4 تيرابايت وواجهة PCIe Gen5 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston 2048GB Kingston FURY Renegade Gen5 PCIe 5.0, up to 14,700/14,000MB/s M.2 NVMe SSD",
+        "price_SAR": 1899.0,
+        "price_USD": 506.40,
+        "description": "قرص SSD من كينغستون بسعة 2 تيرابايت وواجهة PCIe Gen5 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Corsair MP700 PRO SE, 4TB, with Air Cooler PCIe Gen5 x4 NVMe 2.0 M.2 SSD",
+        "price_SAR": 3699.0,
+        "price_USD": 986.40,
+        "description": "قرص SSD من كورسير بسعة 4 تيرابايت وواجهة PCIe Gen5 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Kingston 4096GB Kingston FURY Renegade Gen5 PCIe 5.0, up to 14,800/14,000MB/s M.2 NVMe SSD",
+        "price_SAR": 2499.0,
+        "price_USD": 666.40,
+        "description": "قرص SSD من كينغستون بسعة 4 تيرابايت وواجهة PCIe Gen5 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        },
+        {
+        "name": "Corsair MP700 PRO SE 4TB PCIe 5.0 x4 NVMe M.2 SSD",
+        "price_SAR": 1999.0,
+        "price_USD": 532.53,
+        "description": "قرص SSD من كورسير بسعة 4 تيرابايت وواجهة PCIe Gen5 (M.2).",
+        "image": "https://www.infiniarc.com/web/image/product.product/8178/image_1024?unique=dba7902"
+        }
+    ],
+    "Coolers": [
+        {
+        "name": "DeepCool AG400 ARGB Digital White air cooler",
+        "price_SAR": 269.0,
+        "price_USD": 71.73,
+        "description": "مبرد من ديبكول هوائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "THERMALRIGHT Frozen Warframe SE 360 Argb Black Water Cooler",
+        "price_SAR": 1250.0,
+        "price_USD": 333.33,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "THERMALRIGHT Frozen Warframe SE 360 Argb White Water Cooler",
+        "price_SAR": 1250.0,
+        "price_USD": 333.33,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Thermalright Assassin X 120 Refined SE Argb White Air CPU Cooler",
+        "price_SAR": 689.0,
+        "price_USD": 183.73,
+        "description": "مبرد من Thermalright هوائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Thermalright Frozen Vision ARGB 360 White Water Cooler V2",
+        "price_SAR": 999.0,
+        "price_USD": 266.40,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Thermalright Frozen Vision ARGB 360 Black Water Cooler V2",
+        "price_SAR": 999.0,
+        "price_USD": 266.40,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "DeepCool LT720 WH 360mm, FK120 FDB Fans, Multidimensional Infinity Mirror Block Liquid CPU Cooler",
+        "price_SAR": 1299.0,
+        "price_USD": 346.40,
+        "description": "مبرد من ديبكول مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "THERMALRIGHT Frozen Infinity 360 Black Water Cooler",
+        "price_SAR": 999.0,
+        "price_USD": 266.40,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "THERMALRIGHT Core Matrix 360 RGB Black Water Cooler",
+        "price_SAR": 699.0,
+        "price_USD": 186.40,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "THERMALRIGHT Frozen Horizon 360 Argb Black Water Cooler V2",
+        "price_SAR": 989.0,
+        "price_USD": 263.73,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "THERMALRIGHT Frozen Notte 360 Argb White Water Cooler V2",
+        "price_SAR": 1099.0,
+        "price_USD": 293.07,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "DeepCool MYSTIQUE 360 LCD White Liquid Cooler INFINIARC Edition",
+        "price_SAR": 899.0,
+        "price_USD": 239.73,
+        "description": "مبرد من ديبكول مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Thermalright Aqua Elite 360 Black Argb V3 Water CPU Cooler",
+        "price_SAR": 699.0,
+        "price_USD": 186.40,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "THERMALRIGHT Frozen Notte 360 Argb Black Water Cooler V2",
+        "price_SAR": 1099.0,
+        "price_USD": 293.07,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "DeepCool LT520 WH 240mm, FK120 FDB Fans, Multidimensional Infinity Mirror Block Liquid CPU Cooler",
+        "price_SAR": 849.0,
+        "price_USD": 226.40,
+        "description": "مبرد من ديبكول مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "THERMALRIGHT Frozen Infinity 360 White Water Cooler",
+        "price_SAR": 1999.0,
+        "price_USD": 532.53,
+        "description": "مبرد من Thermalright مائي.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        }
+    ],
+    "Fans": [
+        {
+        "name": "THERMALRIGHT TL-M12 Single White 120mm Case Fan",
+        "price_SAR": 99.0,
+        "price_USD": 26.40,
+        "description": "مروحة من Thermalright بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "THERMALRIGHT TL-M12 Single Black 120mm Case Fan",
+        "price_SAR": 99.0,
+        "price_USD": 26.40,
+        "description": "مروحة من Thermalright بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Deepcool FT12 120mm Black Single Fan",
+        "price_SAR": 109.0,
+        "price_USD": 29.07,
+        "description": "مروحة من ديبكول بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Deepcool FT12 120mm White Single Fan",
+        "price_SAR": 109.0,
+        "price_USD": 29.07,
+        "description": "مروحة من ديبكول بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "CORSAIR iCUE Link LX120 Reverse RGB 120mm PWM Triple Pack White Fans",
+        "price_SAR": 119.0,
+        "price_USD": 31.73,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Deepcool FT14 140mm White Single Fan",
+        "price_SAR": 129.0,
+        "price_USD": 34.40,
+        "description": "مروحة من ديبكول بحجم 140 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "CORSAIR iCUE Link LX120 RGB 120mm PWM Single Pack Fan",
+        "price_SAR": 99.0,
+        "price_USD": 26.40,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Corsair iCUE Link LX120 RGB 120mm PWM Triple Pack Black Fans",
+        "price_SAR": 359.0,
+        "price_USD": 95.73,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Thermalright TL-K12RW 120mm ARGB Case Fan, Silent CPU Fan, White Desktop Cooling CPU Fan",
+        "price_SAR": 219.0,
+        "price_USD": 58.40,
+        "description": "مروحة من Thermalright بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "CORSAIR iCUE Link LX120 RGB 120mm PWM Single White Fan",
+        "price_SAR": 119.0,
+        "price_USD": 31.73,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Corsair iCUE Link RX120 MAX RGB 120mm PWM Thick Fan Expansion - White",
+        "price_SAR": 179.0,
+        "price_USD": 47.73,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Corsair iCUE Link QX120 RGB 120mm PWM PC Fans Starter Kit With ICUE Link System Hub",
+        "price_SAR": 399.0,
+        "price_USD": 106.40,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Corsair iCUE Link RX120 RGB 120mm PWM Single Black Fan",
+        "price_SAR": 119.0,
+        "price_USD": 31.73,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Corsair iCUE Link RX120 RGB 120mm PWM Single White Fan",
+        "price_SAR": 119.0,
+        "price_USD": 31.73,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "Corsair iCUE Link RX120 MAX RGB 120mm PWM Thick Fan Expansion - Black",
+        "price_SAR": 179.0,
+        "price_USD": 47.73,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        },
+        {
+        "name": "CORSAIR iCUE Link LX120 RGB 120mm PWM Triple Pack White Fans",
+        "price_SAR": 119.0,
+        "price_USD": 31.73,
+        "description": "مروحة من كورسير بحجم 120 ملم.",
+        "image": "https://www.infiniarc.com/web/image/product.product/7642/image_1024?unique=cc1250c"
+        }
+    ],
+    "PSU": [
+        {
+        "name": "Deepcool PL650D 650W, 80 PLUS Bronze, Non-Modular Power Supply",
+        "price_SAR": 259.0,
+        "price_USD": 69.07,
+        "description": "مزود طاقة من ديبكول بقوة 650 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "SeaSonic S12Iii 650W, 80Plus Bronze PSU",
+        "price_SAR": 269.0,
+        "price_USD": 71.73,
+        "description": "مزود طاقة من سيزونيك بقوة 650 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "CORSAIR RMe Series RM1000e Fully Modular Gold Low-Noise ATX Power Supply",
+        "price_SAR": 1399.0,
+        "price_USD": 373.07,
+        "description": "مزود طاقة من كورسير بقوة 1000 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "DEEPCOOL PK650D BRONZE 650W 80 Plus BRONZE",
+        "price_SAR": 269.0,
+        "price_USD": 71.73,
+        "description": "مزود طاقة من ديبكول بقوة 650 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "ASUS ROG THOR 1600T Aura Sync & OLED Display, 1600W Full Modular, 80 Plus Titanium GAMING Power Supply",
+        "price_SAR": 2349.0,
+        "price_USD": 626.40,
+        "description": "مزود طاقة من أسوس بقوة 1600 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "Asus TUF Gaming 850W 80+ Gold Certified Fully Modular ATX Power Supply",
+        "price_SAR": 1699.0,
+        "price_USD": 452.27,
+        "description": "مزود طاقة بقوة 850 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "CORSAIR RMe Series RM850e Gold Fully Modular Low-Noise ATX Power Supply",
+        "price_SAR": 449.0,
+        "price_USD": 119.73,
+        "description": "مزود طاقة من كورسير بقوة 850 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "ASUS Prime 750W 80 Plus gold, Full Modular PSU",
+        "price_SAR": 499.0,
+        "price_USD": 133.07,
+        "description": "مزود طاقة من أسوس بقوة 750 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "Corsair RM1000x Gold-certified Fully Modular Power Supply",
+        "price_SAR": 489.0,
+        "price_USD": 130.40,
+        "description": "مزود طاقة من كورسير بقوة 1000 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "ASUS TUF Gaming 750W 80 Plus Bronze, Dual ball fan bearings PSU",
+        "price_SAR": 579.0,
+        "price_USD": 154.40,
+        "description": "مزود طاقة من أسوس بقوة 750 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "Corsair RM750x Gold-certified Fully Modular Power Supply",
+        "price_SAR": 129.0,
+        "price_USD": 34.40,
+        "description": "مزود طاقة من كورسير بقوة 750 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "ASUS TUF Gaming 750W, Gold, Fully Modular, Dual Ball Bearing Power Supply",
+        "price_SAR": 459.0,
+        "price_USD": 122.40,
+        "description": "مزود طاقة من أسوس بقوة 750 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "ASUS Prime 850W Gold Full modular White PSU",
+        "price_SAR": 699.0,
+        "price_USD": 186.40,
+        "description": "مزود طاقة من أسوس بقوة 850 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "Asus TUF Gaming 1000W 80+ Gold Certified Fully Modular ATX Power Supply",
+        "price_SAR": 299.0,
+        "price_USD": 79.73,
+        "description": "مزود طاقة من أسوس بقوة 1000 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "Asus TUF Gaming 1000W Gold White Edition PSU",
+        "price_SAR": 599.0,
+        "price_USD": 159.73,
+        "description": "مزود طاقة من أسوس بقوة 1000 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        },
+        {
+        "name": "Corsair AX1600i Digital ATX Fully-Modular, 80 PLUS TITANIUM Power Supply",
+        "price_SAR": 1699.0,
+        "price_USD": 452.27,
+        "description": "مزود طاقة من كورسير بقوة 1600 واط.",
+        "image": "https://www.infiniarc.com/web/image/product.product/8330/image_1024?unique=3ae06dd"
+        }
+    ]
+    }

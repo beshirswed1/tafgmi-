@@ -1,0 +1,109 @@
+ body {
+            font-family: 'Tajawal', serif;
+            direction: rtl;
+            background-color: #f3f4f6;
+            text-align: right;
+        }
+
+        /* تنسيقات مخصصة للهيدر */
+        .main-header {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem;
+            background: linear-gradient(70deg, #00d9ff, #308dff, #0000ff, #7b00ff, #ff0084);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: white;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .logo-tag {
+            color: #d1d5db;
+        }
+
+        .logo-miat {
+            color: #3b82f6;
+        }
+
+        /* تنسيقات النافبار الرئيسي */
+        .main-nav .nav-item {
+            transition: all 0.3s ease;
+        }
+        .main-nav .nav-item:hover {
+            background-color: #f1f5f9;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+
+        /* تنسيقات قسم العروض والمنتجات */
+        .latest-offers, .most-sold {
+            background-color: #fff;
+            padding: 3rem 1rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            margin-top: 2rem;
+        }
+        .offer-card {
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: transform 0.3s ease;
+            max-width: 250px;
+        }
+        .offer-card:hover {
+            transform: scale(1.03);
+        }
+
+        /* تنسيقات قسم تواصل معنا */
+        .form-section {
+            background: linear-gradient(135deg, #1f2937 0%, #0f172a 100%);
+            border-radius: 1.5rem;
+        }
+        .form-container {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 1.5rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+        }
+        .input-field {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            border-radius: 0.75rem;
+        }
+        .input-field:focus {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-color: #3b82f6;
+        }
+        .submit-btn {
+            background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+            border-radius: 9999px;
+            box-shadow: 0 4px 14px 0 rgba(0, 118, 255, 0.39);
+            transition: all 0.3s ease;
+        }
+        .submit-btn:hover {
+            background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+            transform: translateY(-2px);
+        }
+
+        /* تنسيقات المربع المنبثق (Modal) */
+        .modal-overlay {
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+        .modal-show {
+            display: flex;
+            opacity: 1;
+        }
+        .modal-show > div {
+            transform: scale(1);
+        }
